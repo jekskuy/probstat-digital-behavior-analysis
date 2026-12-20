@@ -22,7 +22,7 @@ requirements.txt           # Dependensi Python
 ## Cara menjalankan
 
 1. Siapkan Python 3.11+ dan environment virtual bila diperlukan.
-2. Pasang pustaka melalui `pip install -r requirements.txt`.
+2. Pasang library melalui `pip install -r requirements.txt`.
 3. Letakkan dataset survei yang **diizinkan untuk digunakan** pada folder utama dengan nama persis `Data Survei Tugas Besar Probstat 2026 (Fase 2).xlsx`.
 4. Buka `Tubes_Probstat_2026.ipynb` dari folder utama proyek (working directory proyek), pilih kernel Python yang sudah dipasang dependensinya, lalu jalankan semua sel secara berurutan.
 
